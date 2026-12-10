@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대한민국 영재 수사대 · 심사용 사본</title>
+<style>
+  :root { --ink:#14232b; --teal:#1f7a66; --teal2:#2f9e83; --bg:#eef3f1; --line:#d5e2dd; --muted:#44585f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6;
+         font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+         word-break: keep-all; }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  header { background: var(--ink); color: #fff; padding: 56px 24px 48px; }
+  .eyebrow { color: #7ed6be; font-size: 14px; letter-spacing: .08em; font-weight: 700; margin: 0 0 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); margin: 0 0 12px; line-height: 1.25; }
+  header p { margin: 0; color: #d6e4e0; font-size: 17px; }
+  main { padding: 36px 24px 56px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  a.card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 26px 24px;
+           color: inherit; text-decoration: none; box-shadow: 0 1px 2px rgba(0,0,0,.04); transition: border-color .15s, transform .15s; }
+  a.card:hover, a.card:focus-visible { border-color: var(--teal2); transform: translateY(-2px); outline: none; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 700; color: #fff; background: var(--teal); border-radius: 999px; padding: 3px 12px; margin-bottom: 12px; }
+  .card h2 { margin: 0 0 8px; font-size: 22px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15.5px; }
+  .go { font-weight: 700; color: var(--teal); }
+  .note { margin: 28px 0 0; padding-left: 20px; font-size: 14.5px; color: var(--muted); }
+  .note li { margin: 4px 0; }
+  footer { border-top: 1px solid var(--line); padding: 18px 24px 28px; font-size: 13px; color: #5d7077; }
+  @media (prefers-reduced-motion: reduce) { a.card { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">심사용 사본</p>
+    <h1>대한민국 영재 수사대</h1>
+    <p>웹 가상 실험대와 실제 모둠 실험을 잇는 중학교 과학영재 수사형 탐구 프로그램</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="cards">
+      <a class="card" href="student/">
+        <span class="tag">학생용 화면</span>
+        <h2>학생이 보는 그대로</h2>
+        <p>입대 훈련 → 사건 수사 → 협동사건 → 승급 순서로 진행합니다. 각 수사부의 입대 훈련을 마치면 사건을 원하는 순서로 고릅니다.</p>
+        <span class="go">학생용 열기 →</span>
+      </a>
+      <a class="card" href="teacher/">
+        <span class="tag">교사용 화면</span>
+        <h2>모든 사건 바로 열람</h2>
+        <p>모든 과정과 협동사건을 바로 열고 정답과 결말을 볼 수 있습니다. 위쪽 메뉴의 ‘학급 기록’에서 학생이 적어 둔 수사 코드를 모아 봅니다.</p>
+        <span class="go">교사용 열기 →</span>
+      </a>
+    </div>
+    <ul class="note">
+      <li>설치와 로그인 없이 브라우저에서 실행됩니다. 진행 기록은 그 브라우저에만 저장됩니다.</li>
+      <li>교사용 ‘학급 기록’은 ‘예시 넣기’로 시연용 예시 코드를 넣어 시험해 볼 수 있습니다. 코드는 브라우저 밖으로 보내지 않습니다.</li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <div class="wrap">© 2026 대한민국 영재 수사대 · CC BY-NC-SA 4.0</div>
+</footer>
+</body>
+</html>
